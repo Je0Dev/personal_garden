@@ -1,8 +1,6 @@
 # Cosmos
 
-> A personal digital garden.
-
-<img src="src/assets/images/shipwrecked-sailor.jpg" alt="an image" width="100%" />
+> An old personal digital garden,kept for the vibes
 
 ---
 
